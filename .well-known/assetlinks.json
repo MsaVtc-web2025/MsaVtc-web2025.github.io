@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.msavtc.interviewprep",
+      "sha256_cert_fingerprints": ["B8:8B:2A:58:2A:A3:75:98:1E:97:7A:3A:0D:ED:28:D3:E8:7D:E5:1F:65:7A:A6:0F:8C:A4:65:8D:4E:18:A9:C1"]
+    }
+  }
+]
